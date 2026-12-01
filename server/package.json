@@ -5,8 +5,8 @@
   "description": "Express backend for MERN Attendance Advisor with Groq AI",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js"
   },
   "keywords": [
     "express",
